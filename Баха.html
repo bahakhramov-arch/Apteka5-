@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Аптека 5+</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+    }
+    header {
+      background-color: #e02424; /* pharmacy red */
+    }
+    .logo-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background-color: #e02424;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 2.5rem;
+      color: white;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .logo-text {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-left: 0.75rem;
+      color: white;
+      user-select: none;
+    }
+    nav a {
+      @apply text-white hover:underline transition;
+    }
+    footer {
+      background-color: #e02424;
+      color: white;
+    }
+    a:focus-visible {
+      outline: 2px dashed #e02424;
+      outline-offset: 4px;
+    }
+    .telegram-btn {
+      background-color: #0088cc; /* Telegram blue */
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1.125rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    .telegram-btn:hover {
+      background-color: #007bb5;
+    }
+    .telegram-btn svg {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <header class="flex items-center px-6 py-3 shadow-md sticky top-0 z-50">
+    <div class="logo-circle" aria-label="Логотип аптеки 5 плюс" role="img">
+      5+
+    </div>
+    <div class="logo-text">Аптека 5+</div>
+    <nav class="ml-auto space-x-6 text-lg font-semibold">
+      <a href= tabindex="0">О нас</a>
+     
+      <a href= tabindex="0">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow container mx-auto px-6 py-10">
+    <section class="text-center max-w-4xl mx-auto mb-16">
+      <h1 class="text-4xl font-extrabold mb-4">Добро пожаловать в аптеку 5+</h1>
+      <p class="text-lg text-gray-700">Здоровье и забота для всей семьи. Широкий ассортимент лекарств и медицинских товаров по доступным ценам.</p>
+      <a href="https://ibb.co/h1MthjBM"><img src="https://i.ibb.co/Z1JktPBJ/photo-2025-08-19-17-38-43-2.jpg" alt="photo-2025-08-19-17-38-43-2" border="0"></a>
+      
+      <div class="mt-8">
+        <a href="https://t.me/onlaynapteka5plyus_bot" class="telegram-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.304.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          Заказать лекарство в Telegram
+        </a>
+      </div>
+    </section>
+    <section id="about" class="mb-16 max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">О нашей аптеке</h2>
+      <p class="text-gray-700 text-lg leading-relaxed mb-4">
+        Аптека 5+ работает с целью обеспечить каждого клиента качественными лекарствами и консультациями от профессионалов. Мы ценим здоровье и заботу, предлагаем только оригинальные препараты и широкий ассортимент товаров для здоровья.
+      </p>
+     <a href="https://ibb.co/fVBKgyR3"><img src="https://i.ibb.co/vCgrFT5N/IMG-4134.jpg" alt="IMG-4134"></a>
+    </section>
+
+    <section id="branches" class="mb-16 max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Наши филиалы</h2>
+      <p class="text-lg text-gray-700 mb-4">
+        У нас более 11 филиалов по всему городу! Вы можете найти все локации и подробную информацию в нашем Telegram-канале:
+      </p>
+
+     <a href="https://ibb.co/bjytfLhb"><img src="https://i.ibb.co/5XzZ7vDK/564510c5-0f70-4d27-bce3-b0e5fbe200dc-1.png" alt="564510c5-0f70-4d27-bce3-b0e5fbe200dc-1" border="0"></a>
+
+      <a href="https://t.me/apteka5effektfarmamed" class="telegram-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.304.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        Посмотреть все филиалы в Telegram
+      </a>
+    </section>
+
+    <section id="contacts" class="mb-16 max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Контакты</h2>
+     
+      <p class="text-lg text-gray-700 mb-2">Телефон: +998 99 494 11 55  /p>
+      
+      <div class="mt-8">
+        <a href="https://t.me/onlaynapteka5plyus_bot" class="telegram-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.304.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          Заказать лекарство в Telegram
+        </a>
+      </div>
+    </section>
+  </main>
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(90deg, #16a085, #27ae60);
+            color: white;
+            padding: 40px 10px;
+            border-bottom: 5px solid #138a52;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        .branches {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 50px;
+        }
+
+        .branch {
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .branch:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .branch img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .branch h3 {
+            text-align: center;
+            margin: 18px 0 6px;
+            color: #16a085;
+            font-size: 1.3em;
+        }
+
+        .branch p {
+            text-align: center;
+            color: #555;
+            padding-bottom: 18px;
+            font-size: 1.05em;
+        }
+
+        footer {
+            text-align: center;
+            background: #16a085;
+            color: white;
+            padding: 18px;
+            font-size: 0.95em;
+        }
+    </style>
+    </head>
+<body>
+    <header>
+        <h1>Филиалы Apteka 5+</h1>
+        <p>Наши аптеки по городу — выберите ближайшую к вам!</p>
+    </header>
+
+    <section class="branches">
+        <div class="branch">
+            <img src="https://i.ibb.co/tPQZvMMC/photo-2025-05-12-13-39-14.jpg" alt="Филиал 1">
+            <h3>Филиал №1</h3>
+            <p>Абдурауф фитрат 29</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/N2JzTh8S/photo-2025-05-12-13-39-28.jpg" alt="Филиал 2">
+            <h3>Филиал №2</h3>
+            <p>Ул.Фаробий 332</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/JFSxjC9q/photo-2025-05-12-13-39-38.jpg" alt="Филиал 3">
+            <h3>Филиал №3</h3>
+            <p>Ул.Паркент 11/115</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/d012C5nP/photo-2025-05-12-13-39-53.jpg" alt="Филиал 4">
+            <h3>Филиал №4</h3>
+            <p>Абдурауф Фитрат 83</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/WNGbVJSV/photo-2025-05-12-13-40-02.jpg" alt="Филиал 5">
+            <h3>Филиал №5</h3>
+            <p>Абдурауф Фитрат 83</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/yngBkcbb/photo-2025-05-12-13-40-11.jpg" alt="Филиал 6">
+            <h3>Филиал №6</h3>
+            <p>Буюук Ипак йоли 62/27</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/jvVqyY5d/photo-2025-05-12-13-40-21.jpg" alt="Филиал 7">
+            <h3>Филиал №7</h3>
+            <p>Гайдар Алиеев 303/13</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/Kp0GxKqv/photo-2025-05-12-13-40-31.jpg" alt="Филиал 8">
+            <h3>Филиал №8</h3>
+            <p>Паркент 11/116</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/pkbnS38/photo-2025-05-12-13-40-40.jpg" alt="Филиал 9">
+            <h3>Филиал №9</h3>
+            <p>Узар 85</p>
+        </div>
+
+        <div class="branch">
+            <img src="https://i.ibb.co/ZpHNWrjy/photo-2025-05-12-13-40-49.jpg" alt="Филиал 10">
+            <h3>Филиал №10</h3>
+            <p>Ош 50</p>
+        </div>
+        
+        <div class="branch">
+            <img src="https://i.ibb.co/k64VL0sS/photo-2025-06-25-16-59-37.jpg" alt="Филиал 11">
+            <h3>Филиал №11</h3>
+            <p>Бирлашган 2 тор</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 EFFEKT PHARMA</p>
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
